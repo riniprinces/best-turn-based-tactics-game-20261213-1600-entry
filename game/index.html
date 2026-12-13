@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thornbanner — Ashes of the Vale</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; background:#0b0f1a; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center;
+         background:radial-gradient(1200px 700px at 50% 30%, #1c2440 0%, #0b0f1a 70%); }
+  #wrap { position:relative; line-height:0; }
+  canvas { border-radius:10px; box-shadow:0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(232,197,116,.25);
+           cursor:pointer; background:#10182e; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/input.js"></script>
+</body>
+</html>
